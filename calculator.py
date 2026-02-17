@@ -1,10 +1,10 @@
-
-def sqrt(a):
-    if a < 0:
-        return "Ошибка: квадратный корень из отрицательного числа"
-    return a ** 0.5
-
-# Добавьте в функцию main():
-# После остальных операций добавьте:
-#     elif op == 'sqrt':
-#         result = sqrt(a)
+def divide(a, b):
+    """Деление с улучшенной обработкой ошибок"""
+    if b == 0:
+        return "Ошибка: деление на ноль"
+    try:
+        result = a / b
+        # Округляем до 2 знаков для удобства
+        return round(result, 2)
+    except Exception as e:
+        return f"Ошибка при делении: {e}"
