@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # calculator.py
 def add(a, b):
     return a + b
@@ -36,3 +37,15 @@ def main():
 
 if __name__ == "__main__":
     main()
+=======
+
+def sqrt(a):
+    if a < 0:
+        return "Ошибка: квадратный корень из отрицательного числа"
+    return a ** 0.5
+
+# Добавьте в функцию main():
+# После остальных операций добавьте:
+#     elif op == 'sqrt':
+#         result = sqrt(a)
+>>>>>>> 57391edf5fc6275d13122fc259e815faf3c96d77
